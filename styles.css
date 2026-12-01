@@ -1,0 +1,149 @@
+* {
+
+    margin: 0px;
+    padding: 0px;
+
+
+}
+
+
+
+nav img {
+
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+
+}
+
+nav {
+
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    padding: 15px;
+    border-bottom: 2px solid rgb(255, 255, 255);
+    background-color: rgb(51, 1, 97);
+    color: rgb(0, 0, 0);
+    padding: 14px 24px;
+    position: sticky;
+    top: 0;
+
+}
+
+UL {
+
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+}
+
+a {
+
+    text-decoration: none;
+
+}
+
+input {
+
+    padding: 8px;
+    border-radius: 10px;
+    width: 800px;
+
+}
+
+li {
+
+    border-right: 2px solid black;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-right: 9px;
+
+}
+
+a h3:hover {
+
+    background-color: rgb(58, 58, 247);
+    color: aqua;
+
+}
+
+* {
+
+    box-sizing: border-box;
+
+}
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+body {
+
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(51, 51, 51);
+    color: rgb(0, 0, 0);
+
+}
+
+.hero {
+
+    background-color: rgb(51, 1, 97);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 60px 20px;
+
+}
+
+.hero h1 {
+
+    margin: 0 0 10px 0;
+
+}
+
+.contenido {
+
+    display: flex;
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px;
+
+}
+
+.zona-productos {
+
+    flex: 3;
+
+}
+
+.productos {
+    display: flex;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+}
+
+.tarjeta {
+
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgb(243, 243, 243);
+    color: black;
+
+}
+
+.tarjeta button{
+
+    color: rgb(255, 255, 255);
+background-color: rgb(84, 84, 255);
+
+}
